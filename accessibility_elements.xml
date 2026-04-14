@@ -81,8 +81,8 @@
 			<space />
 			<key key="highway" value="path" />
 			<key key="path" value="crossing" />
-			<key key="foot" value="designed" />
-			<key key="bicycle" value="designed" />
+			<key key="foot" value="designated" />
+			<key key="bicycle" value="designated" />
 			<key key="segregated" value="no" />
 			<reference ref="crossing_tags"/>
 		</item>
@@ -291,8 +291,8 @@
 		<item name="Shared crossing" it.name="Attraversamento condiviso" type="way" icon="presets/transport/way/combined_foot_cycleway.svg">
 			<key key="highway" value="path" />
 			<key key="path" value="crossing" />
-			<key key="foot" value="designed" />
-			<key key="bicycle" value="designed" />
+			<key key="foot" value="designated" />
+			<key key="bicycle" value="designated" />
 			<key key="segregated" value="no" />
 		</item>
 
